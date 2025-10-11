@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>✅ Todo Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Task Records</h1>
+    <p>Manage your daily tasks easily using Fetch API & Spring Boot</p>
+  </header>
+
+  <main class="app-container">
+
+   
+    <section class="create-section">
+      <h2>Add New Task / Record</h2>
+      <form id="todo-form">
+        <input type="text" id="todo-title" placeholder="Enter a new task..." required />
+        <input type="date" id="todo-date" required />
+        <select id="todo-status">
+          <option value="Pending">Pending</option>
+          <option value="Completed">Completed</option>
+        </select>
+        <input type="text" id="todo-class" placeholder="Class/Department" />
+        <input type="text" id="todo-time" placeholder="Time (e.g., 12:00 - 17:00)" />
+        <input type="text" id="todo-notes" placeholder="Notes" />
+        <button type="submit">➕ Add Record</button>
+        <button type="button" id="clear-form">Clear Form</button>
+      </form>
+    </section>
+
+    
+   
+       
+
+    
+    <div class="controls">
+      <button id="export-csv">Export to CSV</button>
+      <button id="mark-completed">Mark All Completed</button>
+      <button id="clear-all">Clear All Records</button>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>© 2025 Todo Manager | Built with HTML, CSS, JavaScript + Spring Boot</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
